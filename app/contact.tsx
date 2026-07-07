@@ -1,5 +1,5 @@
 import { StyleSheet, Text, View } from "react-native";
-import { vintageColors } from "./style/style";
+import { vintageColors } from "../style/style";
 
 export default function Contact() {
   return (

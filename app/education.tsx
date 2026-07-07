@@ -4,7 +4,7 @@ export default function Education() {
         <View>
             <Text>
                 My Education</Text>
-            <Text>KMUTNB</Text>
+            <Text>Lorem ipsum dolor sit amet adipisicing elit.</Text>
         </View>
     )
 }

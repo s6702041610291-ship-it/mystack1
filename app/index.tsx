@@ -19,7 +19,7 @@ export default function Index() {
 
           {/* Menu */}
           <View style={vintage.menu}>
-            <Text style={vintage.menuItem}>Header 1</Text>
+            <Text style={vintage.menuItem}>Home</Text>
             <Link href="/education" style={vintage.menuItem}>Education</Link>
             <Link href="/contact" style={[vintage.menuItem, { borderBottomWidth: 0 }]}>Contact</Link>
           </View>
